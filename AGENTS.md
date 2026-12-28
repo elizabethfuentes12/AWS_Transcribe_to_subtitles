@@ -19,7 +19,6 @@ No linter or build step is configured.
 - Lambda handlers use only `boto3` from the runtime; there are no layers. Do not add third-party imports to them.
 - `CDK_code/cdk.out/` is committed synth output. Regenerate it with `cdk synth`; never edit it by hand.
 - `CDK_code/tests/unit/test_cdk_code_stack.py` is the generated CDK stub, not real coverage.
-- `email` in the stack is a placeholder (`YOUR-EMAIL`); keep it a placeholder.
 - Transcribe accepts MP4 files up to 2 GB.
 
 ## Boundaries
